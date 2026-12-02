@@ -6,3 +6,4 @@ assignment*.ipynb
 .DS_Store
 .idea/
 .venv/
+.Rproj.user
